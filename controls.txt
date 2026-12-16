@@ -1,0 +1,9 @@
+Hum Halls - controls
+Move: WASD or arrow keys
+Run: hold Shift
+Use, take, hide, ring a bell: hold E
+Hold your breath (while hiding): hold Shift
+Journal: J
+Mute: M    Reduced flicker: F
+Continue on a card: Space or click
+Touch: drag on the left to move. Hand button = use. Run button = run (hold breath while hiding). Book icon = journal.
